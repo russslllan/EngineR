@@ -17,5 +17,7 @@ private:
 private:
 	Window wnd;
 	RusTimer timer;
-	std::vector<std::unique_ptr<class Box>> pBoxes;
+	std::vector<std::unique_ptr<class Drawable>> pDrawables;
+
+	static constexpr size_t nDrawables = 180;
 };
