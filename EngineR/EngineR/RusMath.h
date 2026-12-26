@@ -2,7 +2,7 @@
 #include <math.h>
 
 constexpr float PI = 3.14159265f;
-constexpr float PI_D = 3.1415926535897932;
+constexpr double PI_D = 3.1415926535897932;
 
 template<typename T>
 constexpr auto sq(const T& x)
